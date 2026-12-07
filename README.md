@@ -1,6 +1,6 @@
 # SQL-Data-Warehouse-And-Analytics-Project
 
-The materials of the data warehouse project: the source files, every script from the videos, and the docs.
+The materials of the data warehouse project: The source files, the scripts, and the docs.
 
 You take raw files from two systems, a CRM and an ERP, and build one data warehouse in SQL Server. At the end, the data is clean and ready for analysis.
 ```
