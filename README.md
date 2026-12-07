@@ -1,15 +1,15 @@
 # SQL-Data-Warehouse-And-Analytics-Project
 
-The materials of the data warehouse project: The source files, the scripts, and the docs.
+The main project components include **the source data files**, **SQL scripts**, **and project documentation**.
 
-You take raw files from two systems, a CRM and an ERP, and build one data warehouse in SQL Server. At the end, the data is clean and ready for analysis.
+Raw data from CRM and ERP systems is integrated, cleaned, and organised into a central data warehouse using SQL Server, producing reliable, well-structured data ready for analysis and reporting.
 ```
 sql-data-warehouse-project/
 ├── datasets/            the six source files the project loads
 │   ├── source_crm/         three files from the CRM system
 │   └── source_erp/         three files from the ERP system
 ├── docs/                the requirements, the diagrams and the notes
-├── scripts/             the project scripts, in the order of the videos
+├── scripts/             the project scripts, in order
 │   ├── init_database.sql   creates the database: run it first
 │   ├── bronze/             loads the raw files
 │   ├── silver/             cleans and prepares the data
