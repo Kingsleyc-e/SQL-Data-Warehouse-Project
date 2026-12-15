@@ -23,4 +23,6 @@ Develop SQL-based analytics to deliver detailed insights into:
 - **Product Performance**
 - **Sales Trends**
 
+[Data Analytic Project](https://github.com/Kingsleyc-e/SQL-Data-Analytics-Project)
+
 These insights empower stakeholders with key business metrics, enabling strategic decision-making.
